@@ -1,0 +1,11 @@
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\bin\Release\net8.0\VisitorManagement.Domain.deps.json
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\bin\Release\net8.0\VisitorManagement.Domain.dll
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\bin\Release\net8.0\VisitorManagement.Domain.pdb
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\obj\Release\net8.0\VisitorManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\obj\Release\net8.0\VisitorManagement.Domain.AssemblyInfoInputs.cache
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\obj\Release\net8.0\VisitorManagement.Domain.AssemblyInfo.cs
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\obj\Release\net8.0\VisitorManagement.Domain.csproj.CoreCompileInputs.cache
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\obj\Release\net8.0\VisitorManagement.Domain.dll
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\obj\Release\net8.0\refint\VisitorManagement.Domain.dll
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\obj\Release\net8.0\VisitorManagement.Domain.pdb
+D:\InteqProject\VisitorManagement\VisitorManagement.Domain\obj\Release\net8.0\ref\VisitorManagement.Domain.dll

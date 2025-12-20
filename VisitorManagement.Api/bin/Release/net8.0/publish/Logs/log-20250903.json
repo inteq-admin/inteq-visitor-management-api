@@ -1,0 +1,899 @@
+{
+  "timestamp": "2025-09-03 16:12:12",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "b31c1c77-89df-4b88-8b86-c653ff8c5a9d",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S00001",
+      "companyId": "C00001",
+      "companyName": "ABH",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:12:50",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "b31c1c77-89df-4b88-8b86-c653ff8c5a9d",
+    "statusCode": 201,
+    "executionTimeMs": 37258,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:17:48",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "d44e201a-eb30-421e-b093-6c9c3986ed47",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "A0001",
+      "companyId": "C0001",
+      "companyName": "Ninja",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:18:24",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "d44e201a-eb30-421e-b093-6c9c3986ed47",
+    "statusCode": 201,
+    "executionTimeMs": 36739,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:18:52",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "d3e37741-5a9e-4269-b791-b142f29d9490",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "A0001",
+      "companyId": "C0001",
+      "companyName": "Ninja",
+      "tower": "Tower 1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+Failed executing DbCommand (49ms) [Parameters=[p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_getUpdatesequenceCardNumber @Tower = @p0
+An exception occurred while iterating over the results of a query for context type 'VisitorManagement.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Error converting data type nvarchar to int.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:18d678fd-ee64-478d-aef4-7f578bce0490
+Error Number:8114,State:5,Class:16
+{
+  "timestamp": "2025-09-03 16:18:59",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "d3e37741-5a9e-4269-b791-b142f29d9490",
+    "statusCode": 201,
+    "executionTimeMs": 6749,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 0,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": false,
+            "isEmailSent": false,
+            "remarks": "Invitation not saved."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:22:15",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "5233f83b-ee4e-459e-9178-6fa817fa8b2b",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "A0001",
+      "companyId": "C0001",
+      "companyName": "Ninja",
+      "tower": "Tower 1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+Failed executing DbCommand (34ms) [Parameters=[p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_getUpdatesequenceCardNumber @Tower = @p0
+An exception occurred while iterating over the results of a query for context type 'VisitorManagement.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Error converting data type nvarchar to int.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:18d678fd-ee64-478d-aef4-7f578bce0490
+Error Number:8114,State:5,Class:16
+{
+  "timestamp": "2025-09-03 16:22:19",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "5233f83b-ee4e-459e-9178-6fa817fa8b2b",
+    "statusCode": 201,
+    "executionTimeMs": 3641,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 0,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": false,
+            "isEmailSent": false,
+            "remarks": "Invitation not saved."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:27:27",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "3f938507-938b-4d91-9055-7474a8399026",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S0002",
+      "companyId": "C0002",
+      "companyName": "NHYUI",
+      "tower": "Tower1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+Failed executing DbCommand (146ms) [Parameters=[p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_getUpdatesequenceCardNumber @Tower = @p0
+An exception occurred while iterating over the results of a query for context type 'VisitorManagement.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Error converting data type nvarchar to int.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:d05feb15-c78a-483b-8d58-24fb9a9e0140
+Error Number:8114,State:5,Class:16
+{
+  "timestamp": "2025-09-03 16:27:43",
+  "level": "Error",
+  "event": "DbError",
+  "message": "Failed to fetch running card number",
+  "exception": {
+    "type": "Microsoft.Data.SqlClient.SqlException",
+    "message": "Error converting data type nvarchar to int.",
+    "stack": "   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)\r\n   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean\u0026 dataReady)\r\n   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()\r\n   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()\r\n   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task\u0026 task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource\u00601 completion, Int32 timeout, Task\u0026 task, Boolean\u0026 usedCache, Boolean asyncWrite, Boolean inRetry, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)\r\n   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.InitializeReader(Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.\u003C\u003Ec.\u003CMoveNext\u003Eb__21_0(DbContext _, Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func\u00603 operation, Func\u00603 verifySucceeded)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.MoveNext()\r\n   at System.Linq.Enumerable.TryGetFirst[TSource](IEnumerable\u00601 source, Boolean\u0026 found)\r\n   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable\u00601 source)\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.\u003C\u003Ec__DisplayClass3_1.\u003CGetRunningCardNumberAsync\u003Eb__0() in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 32\r\n   at System.Threading.Tasks.Task\u00601.InnerInvoke()\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n--- End of stack trace from previous location ---\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task\u0026 currentTaskSlot, Thread threadPoolThread)\r\n--- End of stack trace from previous location ---\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.GetRunningCardNumberAsync(String tower) in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 31"
+  },
+  "data": {
+    "tower": "Tower1"
+  }
+}
+{
+  "timestamp": "2025-09-03 16:27:43",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "3f938507-938b-4d91-9055-7474a8399026",
+    "statusCode": 201,
+    "executionTimeMs": 15818,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 0,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": false,
+            "isEmailSent": false,
+            "remarks": "Invitation not saved."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:29:12",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "5fa7d634-fb18-42e5-b849-bce458654a86",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S0002",
+      "companyId": "C0002",
+      "companyName": "NHYUI",
+      "tower": "Tower1",
+      "remarks": "1",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+Failed executing DbCommand (33ms) [Parameters=[p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_getUpdatesequenceCardNumber @Tower = @p0
+An exception occurred while iterating over the results of a query for context type 'VisitorManagement.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Error converting data type nvarchar to int.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:d05feb15-c78a-483b-8d58-24fb9a9e0140
+Error Number:8114,State:5,Class:16
+{
+  "timestamp": "2025-09-03 16:29:16",
+  "level": "Error",
+  "event": "DbError",
+  "message": "Failed to fetch running card number",
+  "exception": {
+    "type": "Microsoft.Data.SqlClient.SqlException",
+    "message": "Error converting data type nvarchar to int.",
+    "stack": "   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)\r\n   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean\u0026 dataReady)\r\n   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()\r\n   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()\r\n   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task\u0026 task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource\u00601 completion, Int32 timeout, Task\u0026 task, Boolean\u0026 usedCache, Boolean asyncWrite, Boolean inRetry, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)\r\n   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.InitializeReader(Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.\u003C\u003Ec.\u003CMoveNext\u003Eb__21_0(DbContext _, Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func\u00603 operation, Func\u00603 verifySucceeded)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.MoveNext()\r\n   at System.Linq.Enumerable.TryGetFirst[TSource](IEnumerable\u00601 source, Boolean\u0026 found)\r\n   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable\u00601 source)\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.\u003C\u003Ec__DisplayClass3_1.\u003CGetRunningCardNumberAsync\u003Eb__0() in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 32\r\n   at System.Threading.Tasks.Task\u00601.InnerInvoke()\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n--- End of stack trace from previous location ---\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task\u0026 currentTaskSlot, Thread threadPoolThread)\r\n--- End of stack trace from previous location ---\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.GetRunningCardNumberAsync(String tower) in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 31"
+  },
+  "data": {
+    "tower": "Tower1"
+  }
+}
+{
+  "timestamp": "2025-09-03 16:29:16",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "5fa7d634-fb18-42e5-b849-bce458654a86",
+    "statusCode": 201,
+    "executionTimeMs": 3749,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 0,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": false,
+            "isEmailSent": false,
+            "remarks": "Invitation not saved."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:29:26",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "6737717f-df94-45f2-bc08-082c85ff77d1",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S0002",
+      "companyId": "C0002",
+      "companyName": "NHYUI",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:29:43",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "6737717f-df94-45f2-bc08-082c85ff77d1",
+    "statusCode": 201,
+    "executionTimeMs": 16350,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:31:22",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "6b191673-71ea-48c0-b3d6-c39f8bdc4338",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S0002",
+      "companyId": "C0002",
+      "companyName": "NHYUI",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:31:37",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "6b191673-71ea-48c0-b3d6-c39f8bdc4338",
+    "statusCode": 201,
+    "executionTimeMs": 15181,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:31:45",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "9ebe6cf0-00fb-4a66-a629-94dff9ab99b7",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S0002",
+      "companyId": "C0002",
+      "companyName": "NHYUI",
+      "tower": "Tower 1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+Failed executing DbCommand (41ms) [Parameters=[p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_getUpdatesequenceCardNumber @Tower = @p0
+An exception occurred while iterating over the results of a query for context type 'VisitorManagement.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Error converting data type nvarchar to int.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:d05feb15-c78a-483b-8d58-24fb9a9e0140
+Error Number:8114,State:5,Class:16
+{
+  "timestamp": "2025-09-03 16:31:53",
+  "level": "Error",
+  "event": "DbError",
+  "message": "Failed to fetch running card number",
+  "exception": {
+    "type": "Microsoft.Data.SqlClient.SqlException",
+    "message": "Error converting data type nvarchar to int.",
+    "stack": "   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)\r\n   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean\u0026 dataReady)\r\n   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()\r\n   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()\r\n   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task\u0026 task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource\u00601 completion, Int32 timeout, Task\u0026 task, Boolean\u0026 usedCache, Boolean asyncWrite, Boolean inRetry, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)\r\n   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.InitializeReader(Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.\u003C\u003Ec.\u003CMoveNext\u003Eb__21_0(DbContext _, Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func\u00603 operation, Func\u00603 verifySucceeded)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.MoveNext()\r\n   at System.Linq.Enumerable.TryGetFirst[TSource](IEnumerable\u00601 source, Boolean\u0026 found)\r\n   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable\u00601 source)\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.\u003C\u003Ec__DisplayClass3_1.\u003CGetRunningCardNumberAsync\u003Eb__0() in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 32\r\n   at System.Threading.Tasks.Task\u00601.InnerInvoke()\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n--- End of stack trace from previous location ---\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task\u0026 currentTaskSlot, Thread threadPoolThread)\r\n--- End of stack trace from previous location ---\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.GetRunningCardNumberAsync(String tower) in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 31"
+  },
+  "data": {
+    "tower": "Tower 1"
+  }
+}
+{
+  "timestamp": "2025-09-03 16:39:39",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "ab34e25e-a7c9-49db-abbe-2dd73d3a4836",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "L0001",
+      "companyId": "C0001",
+      "companyName": "Test",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:39:54",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "ab34e25e-a7c9-49db-abbe-2dd73d3a4836",
+    "statusCode": 201,
+    "executionTimeMs": 14687,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:40:05",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "438e2747-733a-4ba7-9c63-22d4c601b4fb",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "L0001",
+      "companyId": "C0001",
+      "companyName": "Test",
+      "tower": "Tower 1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+Failed executing DbCommand (17ms) [Parameters=[p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_getUpdatesequenceCardNumber @Tower = @p0
+An exception occurred while iterating over the results of a query for context type 'VisitorManagement.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Error converting data type nvarchar to int.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:04a5b145-8643-48b9-8516-8c51fab1f583
+Error Number:8114,State:5,Class:16
+{
+  "timestamp": "2025-09-03 16:40:11",
+  "level": "Error",
+  "event": "DbError",
+  "message": "Failed to fetch running card number",
+  "exception": {
+    "type": "Microsoft.Data.SqlClient.SqlException",
+    "message": "Error converting data type nvarchar to int.",
+    "stack": "   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)\r\n   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean\u0026 dataReady)\r\n   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()\r\n   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()\r\n   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task\u0026 task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource\u00601 completion, Int32 timeout, Task\u0026 task, Boolean\u0026 usedCache, Boolean asyncWrite, Boolean inRetry, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)\r\n   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.InitializeReader(Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.\u003C\u003Ec.\u003CMoveNext\u003Eb__21_0(DbContext _, Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func\u00603 operation, Func\u00603 verifySucceeded)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.MoveNext()\r\n   at System.Linq.Enumerable.TryGetFirst[TSource](IEnumerable\u00601 source, Boolean\u0026 found)\r\n   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable\u00601 source)\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.\u003C\u003Ec__DisplayClass3_1.\u003CGetRunningCardNumberAsync\u003Eb__0() in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 32\r\n   at System.Threading.Tasks.Task\u00601.InnerInvoke()\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n--- End of stack trace from previous location ---\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task\u0026 currentTaskSlot, Thread threadPoolThread)\r\n--- End of stack trace from previous location ---\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.GetRunningCardNumberAsync(String tower) in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 31"
+  },
+  "data": {
+    "tower": "Tower 1"
+  }
+}
+{
+  "timestamp": "2025-09-03 16:40:27",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "438e2747-733a-4ba7-9c63-22d4c601b4fb",
+    "statusCode": 500,
+    "executionTimeMs": 21975,
+    "responseBody": {
+      "message": "An internal server error occurred: \u0027Error occurred: Error converting data type nvarchar to int.\u0027 | Inner: Error while fetching running card number for tower \u0027Tower 1\u0027.",
+      "status": false,
+      "data": null,
+      "statusCode": 500
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:47:20",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "5325c298-ed28-46b9-90ef-84e86ad8db45",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S0001",
+      "companyId": "C0001",
+      "companyName": "Ninja",
+      "tower": "5",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:48:00",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "5325c298-ed28-46b9-90ef-84e86ad8db45",
+    "statusCode": 201,
+    "executionTimeMs": 40399,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-03 16:48:18",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "ba3e6746-f3b6-46a2-88f1-0b5f4166ebc6",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S0001",
+      "companyId": "C0001",
+      "companyName": "Ninja",
+      "tower": "Tower 5",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-03",
+          "toDate": "2025-09-03"
+        }
+      ]
+    }
+  }
+}
+Failed executing DbCommand (26ms) [Parameters=[p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_getUpdatesequenceCardNumber @Tower = @p0
+An exception occurred while iterating over the results of a query for context type 'VisitorManagement.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Error converting data type nvarchar to int.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:a90fad60-6b8d-43cc-8e13-8e537db79d2b
+Error Number:8114,State:5,Class:16
+{
+  "timestamp": "2025-09-03 16:48:33",
+  "level": "Error",
+  "event": "DbError",
+  "message": "Failed to fetch running card number",
+  "exception": {
+    "type": "Microsoft.Data.SqlClient.SqlException",
+    "message": "Error converting data type nvarchar to int.",
+    "stack": "   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)\r\n   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean\u0026 dataReady)\r\n   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()\r\n   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()\r\n   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task\u0026 task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource\u00601 completion, Int32 timeout, Task\u0026 task, Boolean\u0026 usedCache, Boolean asyncWrite, Boolean inRetry, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)\r\n   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.InitializeReader(Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.\u003C\u003Ec.\u003CMoveNext\u003Eb__21_0(DbContext _, Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func\u00603 operation, Func\u00603 verifySucceeded)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.MoveNext()\r\n   at System.Linq.Enumerable.TryGetFirst[TSource](IEnumerable\u00601 source, Boolean\u0026 found)\r\n   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable\u00601 source)\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.\u003C\u003Ec__DisplayClass3_1.\u003CGetRunningCardNumberAsync\u003Eb__0() in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 32\r\n   at System.Threading.Tasks.Task\u00601.InnerInvoke()\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n--- End of stack trace from previous location ---\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task\u0026 currentTaskSlot, Thread threadPoolThread)\r\n--- End of stack trace from previous location ---\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.GetRunningCardNumberAsync(String tower) in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 31"
+  },
+  "data": {
+    "tower": "Tower 5"
+  }
+}
+{
+  "timestamp": "2025-09-03 16:48:36",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "ba3e6746-f3b6-46a2-88f1-0b5f4166ebc6",
+    "statusCode": 500,
+    "executionTimeMs": 18761,
+    "responseBody": {
+      "message": "An internal server error occurred: \u0027Error occurred: Error converting data type nvarchar to int.\u0027 | Inner: Error while fetching running card number for tower \u0027Tower 5\u0027.",
+      "status": false,
+      "data": null,
+      "statusCode": 500
+    }
+  }
+}

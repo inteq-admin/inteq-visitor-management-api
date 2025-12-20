@@ -1,0 +1,834 @@
+{
+  "timestamp": "2025-09-15 11:46:15",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "81916557-1fe6-40af-a56b-7cb3eaa2cdc0",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S0001",
+      "companyId": "C0001",
+      "companyName": "ABC Corp",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 11:46:46",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "81916557-1fe6-40af-a56b-7cb3eaa2cdc0",
+    "statusCode": 201,
+    "executionTimeMs": 30354,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 11:53:44",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "d87491e9-1a88-441d-879f-04b0867bbcba",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "string",
+      "companyId": "string",
+      "companyName": "string",
+      "tower": "string",
+      "remarks": "string",
+      "invitations": [
+        {
+          "recipientEmail": "string",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+Failed executing DbCommand (207ms) [Parameters=[p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+EXEC sp_getUpdatesequenceCardNumber @Tower = @p0
+An exception occurred while iterating over the results of a query for context type 'VisitorManagement.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Error converting data type nvarchar to int.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:d5679a2b-55f2-4d30-b1ef-671cfb6545e0
+Error Number:8114,State:5,Class:16
+{
+  "timestamp": "2025-09-15 11:54:04",
+  "level": "Error",
+  "event": "DbError",
+  "message": "Failed to fetch running card number",
+  "exception": {
+    "type": "Microsoft.Data.SqlClient.SqlException",
+    "message": "Error converting data type nvarchar to int.",
+    "stack": "   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action\u00601 wrapCloseInAction)\r\n   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)\r\n   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean\u0026 dataReady)\r\n   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()\r\n   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()\r\n   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task\u0026 task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource\u00601 completion, Int32 timeout, Task\u0026 task, Boolean\u0026 usedCache, Boolean asyncWrite, Boolean inRetry, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)\r\n   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)\r\n   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.InitializeReader(Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.\u003C\u003Ec.\u003CMoveNext\u003Eb__21_0(DbContext _, Enumerator enumerator)\r\n   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func\u00603 operation, Func\u00603 verifySucceeded)\r\n   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable\u00601.Enumerator.MoveNext()\r\n   at System.Linq.Enumerable.TryGetFirst[TSource](IEnumerable\u00601 source, Boolean\u0026 found)\r\n   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable\u00601 source)\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.\u003C\u003Ec__DisplayClass3_1.\u003CGetRunningCardNumberAsync\u003Eb__0() in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 32\r\n   at System.Threading.Tasks.Task\u00601.InnerInvoke()\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n--- End of stack trace from previous location ---\r\n   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)\r\n   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task\u0026 currentTaskSlot, Thread threadPoolThread)\r\n--- End of stack trace from previous location ---\r\n   at VisitorManagement.Infrastructure.Repositories.InvitationRepository.GetRunningCardNumberAsync(String tower) in D:\\InteqProject\\VisitorManagement\\VisitorManagement.Infrastructure\\Repositories\\InvitationRepository.cs:line 31"
+  },
+  "data": {
+    "tower": "string"
+  }
+}
+{
+  "timestamp": "2025-09-15 11:54:05",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "d87491e9-1a88-441d-879f-04b0867bbcba",
+    "statusCode": 500,
+    "executionTimeMs": 28125,
+    "responseBody": {
+      "message": "An internal server error occurred: \u0027Error occurred: Error converting data type nvarchar to int.\u0027 | Inner: Error while fetching running card number for tower \u0027string\u0027.",
+      "status": false,
+      "data": null,
+      "statusCode": 500
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 11:55:17",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "2d05ded6-c51e-481d-b95d-238d9001a318",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S00001",
+      "companyId": "C00001",
+      "companyName": "ABC",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 11:55:26",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "2d05ded6-c51e-481d-b95d-238d9001a318",
+    "statusCode": 201,
+    "executionTimeMs": 7208,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:04:54",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "1e8b28e9-4818-4939-9f90-b755fc261a3b",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "S0001",
+      "companyId": "C0001",
+      "companyName": "ABC",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:04:56",
+  "level": "Information",
+  "event": "UploadInvitation_ValidationFailed",
+  "message": "No invitations provided",
+  "data": {
+    "traceId": "a20f4844-c27c-49cb-87c4-32347f2ca230"
+  }
+}
+{
+  "timestamp": "2025-09-15 12:05:10",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "1e8b28e9-4818-4939-9f90-b755fc261a3b",
+    "statusCode": 201,
+    "executionTimeMs": 14678,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:11:48",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "5be06447-5635-40f6-bd75-3246a404d8ec",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "T0001",
+      "companyId": "K0001",
+      "companyName": "ASDF",
+      "tower": "2",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:12:01",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "5be06447-5635-40f6-bd75-3246a404d8ec",
+    "statusCode": 201,
+    "executionTimeMs": 12938,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:14:05",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "95d92db8-98b2-4ecc-9c31-1c8aac2f21ba",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "L0001",
+      "companyId": "M001",
+      "companyName": "SERF",
+      "tower": "5",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:14:15",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "95d92db8-98b2-4ecc-9c31-1c8aac2f21ba",
+    "statusCode": 201,
+    "executionTimeMs": 9385,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:17:05",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "5524680b-f58b-42df-bc18-c64dc5fb2d0c",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "W0001",
+      "companyId": "A0001",
+      "companyName": "CFT",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:17:15",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "5524680b-f58b-42df-bc18-c64dc5fb2d0c",
+    "statusCode": 201,
+    "executionTimeMs": 9411,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:28:29",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "21b88e2b-ca96-4fd4-b6ca-017408ff4f41",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "M001",
+      "companyId": "A001",
+      "companyName": "Deepak",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:28:39",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "21b88e2b-ca96-4fd4-b6ca-017408ff4f41",
+    "statusCode": 201,
+    "executionTimeMs": 9947,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:28:51",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "9a64bdd8-5762-4264-9e78-c9a3cc070a8d",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "M001",
+      "companyId": "A001",
+      "companyName": "Deepak",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:28:55",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "9a64bdd8-5762-4264-9e78-c9a3cc070a8d",
+    "statusCode": 201,
+    "executionTimeMs": 3909,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:29:53",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "77b7d949-09a9-4db4-86e1-64144ae71c36",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "K001",
+      "companyId": "A001",
+      "companyName": "Deepak",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:29:57",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "77b7d949-09a9-4db4-86e1-64144ae71c36",
+    "statusCode": 201,
+    "executionTimeMs": 4043,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:35:34",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "a02dc3c5-9ebf-4c9b-94a0-af790123d906",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "H0001",
+      "companyId": "E0001",
+      "companyName": "Test",
+      "tower": "5",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:35:42",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "a02dc3c5-9ebf-4c9b-94a0-af790123d906",
+    "statusCode": 201,
+    "executionTimeMs": 7801,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:36:21",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "4e8fccc9-bd76-43ce-9848-5425dbd29736",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "H0001",
+      "companyId": "E0001",
+      "companyName": "Test",
+      "tower": "5",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:36:27",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "4e8fccc9-bd76-43ce-9848-5425dbd29736",
+    "statusCode": 201,
+    "executionTimeMs": 5332,
+    "responseBody": {
+      "message": "Invitations uploaded successfully",
+      "status": true,
+      "data": {
+        "uploadedCount": 1,
+        "invitations": [
+          {
+            "email": "deepak1991taneja@gmail.com",
+            "isInvitationUploaded": true,
+            "isEmailSent": true,
+            "remarks": "Email sent successfully."
+          }
+        ]
+      },
+      "statusCode": 201
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:45:43",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "5b9bfef6-c2d0-480c-8735-8e1171e03d13",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "R001",
+      "companyId": "C001",
+      "companyName": "Testing",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:53:04",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "b9faf1b2-2fae-4a3c-951c-2c44420df73d",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "Q0001",
+      "companyId": "W00001",
+      "companyName": "Testing",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 12:58:54",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "a4702ce0-7299-46f0-b3ca-0ab4d6aa4d39",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "X0001",
+      "companyId": "Y0001",
+      "companyName": "Testing",
+      "tower": "3",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 13:11:01",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "bfe0179c-aaf6-48c0-b26d-faef49d9ad44",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "requestBody": {
+      "satffID": "string",
+      "companyId": "string",
+      "companyName": "string",
+      "tower": "1",
+      "remarks": "string",
+      "invitations": [
+        {
+          "recipientEmail": "string",
+          "fromDate": "2025-09-15",
+          "toDate": "2025-09-15"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2025-09-15 13:11:12",
+  "level": "Information",
+  "event": "TestLog",
+  "message": "Checking immediate log write",
+  "data": {
+    "name": "Deepak"
+  }
+}
+{
+  "timestamp": "2025-09-15 13:11:25",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "bfe0179c-aaf6-48c0-b26d-faef49d9ad44",
+    "statusCode": 500,
+    "executionTimeMs": 23925,
+    "responseBody": {
+      "message": "An internal server error occurred: \u0027Error occurred: The specified string is not in the form required for an e-mail address.\u0027 | Inner: Failed to send email to string. Error: The specified string is not in the form required for an e-mail address.",
+      "status": false,
+      "data": null,
+      "statusCode": 500
+    }
+  }
+}
