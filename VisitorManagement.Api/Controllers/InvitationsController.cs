@@ -25,7 +25,7 @@ namespace VisitorManagement.Api.Controllers
         {
             _invitationService = invitationService;
             _apiLogService = apiLogService;
-            _logService = logService;
+            _logService = logService; 
         }
 
         [HttpPost("UploadInvitation")]
