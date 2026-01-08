@@ -13,7 +13,7 @@ using VisitorManagement.Shared.Logging;
 
 namespace VisitorManagement.Api.Controllers
 {
-    [Authorize]
+    //[Authorize]
     [ApiController]
     [Route("api/[controller]")]
     public class InvitationsController : ControllerBase
