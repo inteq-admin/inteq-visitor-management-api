@@ -12,5 +12,23 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v4
 
-    - name: Show folder structure
-      run: find . -name "*.csproj" | head -20
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '8.0.x'
+
+    - name: Restore dependencies
+      run: dotnet restore ./VisitorManagement.Api/VisitorManagement.Api.csproj
+
+    - name: Build
+      run: dotnet build ./VisitorManagement.Api/VisitorManagement.Api.csproj --configuration Release --no-restore
+
+    - name: Publish
+      run: dotnet publish ./VisitorManagement.Api/VisitorManagement.Api.csproj -c Release -o ./publish
+
+    - name: Deploy to Azure
+      uses: azure/webapps-deploy@v3
+      with:
+        app-name: 'inteq-visitor-api'
+        publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
+        package: ./publish
