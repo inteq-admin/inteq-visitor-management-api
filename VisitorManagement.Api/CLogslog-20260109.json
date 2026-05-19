@@ -1,0 +1,57 @@
+Using an in-memory repository. Keys will not be persisted to storage.
+Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+No XML encryptor configured. Key {8136e7d8-0f56-402e-842f-ba7972a58c0d} may be persisted to storage in unencrypted form.
+HTTP GET /swagger responded 301 in 21.4492 ms
+HTTP GET /swagger/index.html responded 200 in 119.4770 ms
+HTTP GET /swagger/swagger-ui.css responded 200 in 131.8982 ms
+HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 141.6123 ms
+HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 355.3468 ms
+HTTP GET /swagger/favicon-32x32.png responded 200 in 22.4152 ms
+HTTP GET /swagger/v1/swagger.json responded 200 in 258.1845 ms
+{
+  "timestamp": "2026-01-09 13:21:53",
+  "level": "Information",
+  "event": "RequestStarted",
+  "message": "Request received",
+  "data": {
+    "traceId": "ed7d448f-658d-4b3f-9fd4-336306e01b38",
+    "httpMethod": "POST",
+    "requestPath": {
+      "value": "/api/Invitations/UploadInvitation",
+      "hasValue": true
+    },
+    "contentType": "application/json",
+    "contentLength": 263,
+    "requestBody": {
+      "staffID": "S0001",
+      "companyId": "C0001",
+      "companyName": "ABC",
+      "tower": "1",
+      "remarks": "Testing",
+      "invitations": [
+        {
+          "recipientEmail": "deepak1991taneja@gmail.com",
+          "fromDate": "2026-01-09",
+          "toDate": "2026-01-09"
+        }
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2026-01-09 13:21:57",
+  "level": "Information",
+  "event": "RequestCompleted",
+  "message": "Request finished",
+  "data": {
+    "traceId": "ed7d448f-658d-4b3f-9fd4-336306e01b38",
+    "statusCode": 401,
+    "executionTimeMs": 3924,
+    "responseBody": {
+      "status": false,
+      "message": "Missing Authorization header. Please provide a valid token.",
+      "statusCode": 401
+    }
+  }
+}
+HTTP POST /api/Invitations/UploadInvitation responded 401 in 4029.2988 ms
